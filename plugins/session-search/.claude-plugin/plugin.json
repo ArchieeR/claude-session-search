@@ -1,0 +1,12 @@
+{
+  "name": "session-search",
+  "description": "Find any past Claude Code session — by topic/content or by exact name — across every project, and pull its context back into your current session via a sub-agent so huge transcripts never blow your context window.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Archie Roberts",
+    "url": "https://x.com/archie15538"
+  },
+  "homepage": "https://github.com/ArchieeR/claude-session-search",
+  "repository": "https://github.com/ArchieeR/claude-session-search",
+  "license": "MIT"
+}
