@@ -3,7 +3,7 @@
   "description": "Deep search over your past Claude Code sessions — by topic or by name, across every project.",
   "owner": {
     "name": "Archie Roberts",
-    "url": "https://x.com/archie15538"
+    "url": "https://x.com/archieldroberts"
   },
   "plugins": [
     {
@@ -13,7 +13,7 @@
       "version": "1.0.0",
       "author": {
         "name": "Archie Roberts",
-        "url": "https://x.com/archie15538"
+        "url": "https://x.com/archieldroberts"
       },
       "license": "MIT"
     }
